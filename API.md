@@ -1,5 +1,5 @@
 De roc-devemy API gebruikt een token verificatie systeem voor alles behalve publieke endpoints zoals /api/getiFrameData
-
+http://localhost:5001 is de standaard port waar de server op draait, als je het op een andere poort draait dan geldt :5001 niet.
 # API endpoints
 ## getUserData
 `POST http://localhost:5001/api/getUserData`
