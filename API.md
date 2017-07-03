@@ -40,58 +40,80 @@ De roc-devemy API gebruikt een token verificatie systeem voor alles behalve publ
 ## removeComment
 `POST http://localhost:5001/api/removeComment`
 ### parameters:
-token - String
-courseId - String
-commentId - String
-userId - String
+1. token - String
+1. courseId - String
+1. commentId - String
+1. userId - String
 
 ## getCourse
 `POST http://localhost:5001/api/getCourse`
 ### parameters:
-token - String
-courseId - String
-userId - String
+1. token - String
+1. courseId - String
+1. userId - String
 
 ## removeCourse
 `POST http://localhost:5001/api/removeCourse`
 ### parameters:
-token - String
-courseId - String
+1. token - String
+1. courseId - String
 
 ## removeAllStudentsFromCourse
 `POST http://localhost:5001/api/removeAllStudentsFromCourse`
 ### parameters:
-token - String
-courseId - String
+1. token - String
+1. courseId - String
 
 ## getStudentsFollowingCourse
 `POST http://localhost:5001/api/getStudentsFollowingCourse`
 ### parameters:
-token - String
-courseId - String
+1. token - String
+1. courseId - String
 
 ## finishCourse
 `POST http://localhost:5001/api/finishCourse`
 ### parameters: 
-token - String
-notFinished - Boolean
-courseId - String
-user - Object
-user._id - String
+1. token - String
+1. notFinished - Boolean
+1. courseId - String
+1. user - Object
+1. user._id - String
 
 ## rateCourse
 `POST http://localhost:5001/api/rateCourse`
 ### parameters:
-token - String
-rating - Number
-courseId - String
+1. token - String
+1. rating - Number
+1. courseId - String
 
 ## unFollowCourse
 `POST http://localhost:5001/api/unFollowCourse`
 ### parameters:
-token - String
-courseId - String
+1. token - String
+1. courseId - String
 
+## followCourse
+`POST http://localhost:5001/api/followCourse`
+### parameters:
+1. token - String
+1. courseId - String
+
+## getFinishedCoursesData 
+`POST http://localhost:5001/api/getFinishedCoursesData`
+### parameters:
+1. token - String
+
+## getiFrameData
+`POST http://localhost:5001/api/getiFrameData`
+### parameters:
+1. userId - String
+1. courseid - String
+
+## getStats
+`POST http://localhost:5001/api/getStats`
+### parameters:
+1. token - String
+1. userId - String
 
 
 
