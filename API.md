@@ -37,7 +37,7 @@ De roc-devemy API gebruikt een token verificatie systeem voor alles behalve publ
 1. URLToCourse - String
 1. description - String
 ### returns status 500 if error else:
-createCourse - Object
+1. createCourse - Object
 
 ## saveEditCourse
 `POST http:/localhost:5001/api/saveEditCourse`
@@ -49,7 +49,7 @@ createCourse - Object
 1. courseId - String
 1. URLToCourse - String
 ### returns status 500 if error else:
-saveEditCourse - Object
+1. saveEditCourse - Object
 
 ## createComment
 `POST http://localhost:5001/api/createComment`
@@ -57,7 +57,7 @@ saveEditCourse - Object
 1. token - String
 1. comment - String
 ### returns status 500 if error else:
-newComments - Object
+1. newComments - Object
 
 
 ## removeComment
@@ -68,7 +68,7 @@ newComments - Object
 1. commentId - String
 1. userId - String
 ### returns status 500 if error else:
-newComments - Object
+1. newComments - Object
 
 ## getCourse
 `POST http://localhost:5001/api/getCourse`
